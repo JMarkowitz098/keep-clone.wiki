@@ -15,7 +15,9 @@
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | indexed                   |
 | `body`            | string    | indexed                   | 
-| `user_id`         | string    | not null, indexed, foreign key| 
+| `color`           | string    | not null                  | 
+| `done`            | boolean   | not null                  | 
+| `author_id`       | string    | not null, indexed, foreign key| 
 | `tag_ids`         | array     | indexed, foreign key      |           
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
