@@ -16,7 +16,7 @@
 | `title`           | string    | indexed                   |
 | `body`            | string    | indexed                   | 
 | `color`           | string    | not null                  | 
-| `done`            | boolean   | not null                  | 
+| `done`            | boolean   |                           | 
 | `author_id`       | string    | not null, indexed, foreign key| 
 | `tag_ids`         | array     | indexed, foreign key      |           
 | `created_at`      | datetime  | not null                  |
