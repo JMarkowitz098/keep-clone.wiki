@@ -21,6 +21,8 @@
 | `tag_ids`         | array     | indexed, foreign key      |           
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
++ `author_id` references `users`
++ `tag_ids` references `tags`
 
 ## `tags`
 | column name       | data type | details                   |
@@ -30,3 +32,4 @@
 | `comment_ids`     | array     | indexed, foreign key      |           
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
++ `comment_ids` references `comments`
