@@ -31,7 +31,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `name`            | string    | not null, indexed, unique |
-| `comment_ids`     | array     | indexed, foreign key      |           
+| `note_ids`     | array     | indexed, foreign key      |           
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
-+ `comment_ids` references `comments`
++ `note_ids` references `notes`
