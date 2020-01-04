@@ -27,7 +27,7 @@
 + `POST /api/tags` - creates a tag
 + `PATCH /api/chirps/:id` - edit a tag
 + `DELETE /api/chirps/:id` - remove a tag and any note associations
-
-
-**Questions**
+  
+  
+**Questions**  
 _Which routes create relationships between tags and notes?_
