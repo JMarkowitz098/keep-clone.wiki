@@ -5,14 +5,12 @@
           1: {
             id: 1,
             username: "user one",
-            email: "user_one@gmail.com",
-            note_ids: [1]
+            email: "user_one@gmail.com"
           },
           2: {
             id: 2,
             username: "user two",
-            email: "user_two@gmail.com",
-            note_ids: [2]
+            email: "user_two@gmail.com"
           }
       },
       notes: {
