@@ -41,7 +41,7 @@
           },
           2: {
               id: 2,
-              name: "tag_twi",
+              name: "tag_two",
               note_ids: [1]
           }
       }
