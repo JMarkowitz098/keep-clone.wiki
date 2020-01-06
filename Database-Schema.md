@@ -15,6 +15,7 @@
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | indexed                   |
 | `body`            | string    | indexed                   | 
+| `position`        | integer   | not null                  | 
 | `color`           | string    | not null                  | 
 | `done`            | boolean   |                           | 
 | `author_id`       | string    | not null, indexed, foreign key| 
