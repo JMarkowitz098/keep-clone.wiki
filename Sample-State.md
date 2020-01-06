@@ -19,6 +19,7 @@
             title: "Note one",
             body: "body one",
             color: "red",
+            position: 1,
             done: false,
             author_id: 1,
             tag_ids: [1,2]
@@ -28,6 +29,7 @@
             title: "Note two",
             body: "body two",
             color: "blue",
+            position: 2,
             done: false,
             author_id: 2,
             tag_ids: []
