@@ -49,7 +49,15 @@
       }
   },
   ui: {
-    loading: true / false
+    modal: {
+      modal: show,
+      note: id: 17,
+      title: "",
+      body: "account: gogome! pw: greenrock",
+      position: 3,
+      color: "yellow",
+      author_id: 13,
+    }
   },
   errors: {
     login: ["Incorrect username/password combination"],
