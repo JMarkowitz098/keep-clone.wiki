@@ -10,21 +10,21 @@ Our components are organized as follows:
     + `LoginFormContainer`
     + `SignupFormContainer`
 
-+ `/`
++ /
   + `GreetingContainer`
   + `Sidebar`
-+ `/notes
++ /notes
   + `NotesIndex`
   + `NoteIndexItem`
   + `CreateNoteForm`
-+ `/notes/:noteId
++ /notes/:noteId
   + `NoteShowContainer`
   + `EditNoteForm`
   + `Modal`
-+ `/login`
++ /login
   + `LoginFormContainer`
-+ `/signup`
++ /signup
   + `SignupFormContainer`
-+ `/tags`
++ /tags
   + `TagIndex`
     + `TagIndexItem`
