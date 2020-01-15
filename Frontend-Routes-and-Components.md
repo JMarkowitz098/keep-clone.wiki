@@ -2,26 +2,29 @@
 Our components are organized as follows:
 + `Root`
   + `App`
-    + `NavBar`
-    + (main component goes here)
+    + `ModalContainer`
+    + `GreetingContainer`
+    + `Sidebar`
+    + `NotesIndexContainer`
     + `Footer`
-
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+    + `LoginFormContainer`
+    + `SignupFormContainer`
 
 + `/`
-  + `Splash`
+  + `GreetingContainer`
+  + `Sidebar`
++ `/notes
   + `NotesIndex`
   + `NoteIndexItem`
+  + `CreateNoteForm`
++ `/notes/:noteId
+  + `NoteShowContainer`
+  + `EditNoteForm`
+  + `Modal`
 + `/login`
-  + `SessionForm`
+  + `LoginFormContainer`
 + `/signup`
-  + `SessionForm`
+  + `SignupFormContainer`
 + `/tags`
   + `TagIndex`
     + `TagIndexItem`
-+ `/notes/new`
-  + `NotesForm`
-+ `/notes/:noteId`
-  + `NoteShow`
-+ `/notes/:noteId/edit`
-  + `NoteForm`
