@@ -1,8 +1,7 @@
 Welcome to the keep-clone wiki!
 
 # Keep Clone
-
-[Keep Clone (Not) Live]()
+[Keep Clone Live](https://jared-keep-clone.herokuapp.com/)
 
 + [MVP list](MVP-List)
 + [Schema](Database-Schema)
